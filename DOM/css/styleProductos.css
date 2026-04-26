@@ -1,0 +1,517 @@
+.hidden {
+    display: none;
+}
+
+/* Efecto de caja sobre el Login*/
+#login-section .card {
+    background: #fefdfd;
+    border: 0.5px solid #000000;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 380px;
+    margin: 24px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/*estilo para el texto del login h2*/
+#login-section h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+/* Estilo de la caja de ingreso de informacion de login*/
+#login-section input {
+    padding: 9px 12px;
+    border: 0.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+/* Efecto de la caja input al estar sobre el */
+#login-section input:focus {
+    border-color: #888;
+}
+
+/* Funciones y diseño del boton login*/
+#btn-login {
+    padding: 9px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+/* Efecto sobre el boton login*/
+#btn-login:hover {
+    background: #333;
+}
+/* Color del mensaje al ingresar mal el usuario */
+.error {
+    color: #be123c;
+    font-size: 12px;
+}
+
+/* Contenedor de tarjetas */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 16px 0;
+}
+
+/* Vista del producto */
+.product-card {
+    background: #ffffff;
+    border: 0.5px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease;
+}
+
+/* Efecto de sombra al pasar el mouse*/
+.product-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* edicion de la vista en la imagen de la tarjeta */
+.product-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Diseño del texto del producto */
+
+.product-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 4px;
+}
+
+/* Diseño de la descripcion del producto */
+.product-card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+/* ── Cuerpo interno de la card ── */
+.card-body {
+    padding: 12px 14px;
+}
+
+/* Forma para mostrar el antiguo precio al tener descuento */
+.price-old {
+    font-size: 15px;
+    color: #aaa;
+    text-decoration: line-through;
+    margin-right: 6px;
+}
+
+/* Forma con color para dar el nuevo precio con el descuento*/
+.price-new {
+    font-size: 15px;
+    font-weight: 700;
+    color: #3c8055;
+}
+
+/* Forma de marcar el descuento que tubo */
+.badge-off {
+    display: inline-block;
+    background: #dcfce7;
+    color: #000000;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 99px;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+/* Boton admin dentro de la tarjeta ── */
+.card-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+/* Boton editar dentro del admin*/ 
+.btn-edit {
+
+    flex: 1;
+    padding: 7px;
+    background: #f0f9ff;
+    color: #348ebe;
+    border: 0.5px solid #b1d1e3;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+/* Efecto o sombra sobre el boton editar*/
+.btn-edit:hover {
+    background: #e0f2fe;
+}
+
+/* Boton Eliminar dentro del admin*/
+.btn-delete {
+    flex: 1;
+    padding: 7px;
+    background: #fff1f2;
+    color: #be123c;
+    border: 0.5px solid #fecdd3;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+/* Efecto del mouse sobre el boton eliminar */
+.btn-delete:hover {
+    background: #ffe4e6;
+}
+/* forma y color del boton guardar*/
+#btn-save-product {
+    padding: 10px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+/* Efecto sobre el boton guardar productos */
+#btn-save-product:hover {
+    background: #333;
+}
+
+/* Formulario de los productos*/
+#admin-section .card {
+    background: #ffffff;
+    border: 0.5px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+#admin-section h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+#admin-section h4 {
+    font-size: 13px;
+    color: #888;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+#product-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+#product-form input {
+    padding: 9px 12px;
+    border: 0.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#product-form input:focus {
+    border-color: #888;
+}
+/* Reutilizacion de acciones para la misma aplicacion*/
+#prod-img,
+#prod-description,
+#btn-save-product {
+    grid-column: 1 / -1;
+}
+
+/* ═══════════════════════════════════════════════
+   AUTH GLOBAL — Modal de login + botones navbar
+   ═══════════════════════════════════════════════ */
+
+/* ── Overlay del modal ── */
+#auth-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+}
+
+#auth-modal-overlay.visible {
+    opacity: 1;
+    pointer-events: all;
+}
+
+#auth-modal-overlay.hidden {
+    display: none;
+}
+
+/* ── Caja del modal ── */
+#auth-modal {
+    background: #fff;
+    border-radius: 16px;
+    padding: 36px 32px 28px;
+    width: 100%;
+    max-width: 360px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    animation: authModalIn 0.3s ease;
+}
+
+@keyframes authModalIn {
+    from { transform: translateY(-20px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+}
+
+@keyframes authShake {
+    0%,  100% { transform: translateX(0); }
+    20%       { transform: translateX(-8px); }
+    40%       { transform: translateX(8px); }
+    60%       { transform: translateX(-5px); }
+    80%       { transform: translateX(5px); }
+}
+
+#auth-modal.shake {
+    animation: authShake 0.4s ease;
+}
+
+/* ── Icono y títulos ── */
+#auth-modal-icon {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: -4px;
+}
+
+#auth-modal h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-align: center;
+    color: #111;
+    margin: 0;
+}
+
+.auth-subtitle {
+    font-size: 0.82rem;
+    color: #888;
+    text-align: center;
+    margin: -6px 0 4px;
+}
+
+/* ── Botón cerrar ── */
+#auth-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    color: #aaa;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0;
+    transition: color 0.2s;
+}
+
+#auth-modal-close:hover { color: #333; }
+
+/* ── Campos del formulario ── */
+.auth-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.auth-field label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #555;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.auth-field input {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.auth-field input:focus {
+    border-color: #111;
+    box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.06);
+}
+
+/* ── Botón ingresar ── */
+#auth-btn-login {
+    margin-top: 4px;
+    padding: 11px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+#auth-btn-login:hover  { background: #333; }
+#auth-btn-login:active { transform: scale(0.98); }
+
+/* ── Mensaje de error ── */
+.auth-error {
+    color: #be123c;
+    font-size: 0.8rem;
+    text-align: center;
+    margin: -4px 0;
+}
+
+/* ── Botones en el navbar ── */
+#nav-auth-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    padding-right: 4px;
+}
+
+#nav-btn-show-login {
+    padding: 6px 14px;
+    background: transparent;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+#nav-btn-show-login:hover { background: #f0f0f0; }
+
+#nav-btn-logout {
+    padding: 6px 14px;
+    background: #560b0b;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+#nav-btn-logout:hover { background: #8a1818; }
+
+/* ── Badge "✓ Admin" ── */
+.nav-admin-badge {
+    font-size: 0.75rem;
+    background: #dcfce7;
+    color: #166534;
+    padding: 3px 8px;
+    border-radius: 99px;
+    font-weight: 600;
+    white-space: nowrap;
+    border: 1px solid #bbf7d0;
+}
+
+/* ── Responsive del modal ── */
+@media (max-width: 576px) {
+    #auth-modal {
+        margin: 16px;
+        padding: 28px 20px 22px;
+    }
+}
+
+/* Diseño para el stock en este caso la separación */
+#store-section {
+    padding: 24px;
+}
+
+/* Diseño al texto del stock */
+#store-section h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    color: #111;
+}
+
+/* Footer o pie de pagina── */
+.footer {
+    background-color: #1f2937;
+    color: #f8fafc;
+}
+
+.footer a:hover {
+    color: #93c5fd;
+}
+
+.footer-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-list a {
+    font-size: 0.95rem;
+}
+
+.footer-list li {
+    margin-bottom: 6px;
+}
+
+.footer-icon-img {
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+}
+/* Responsive */
+@media (max-width: 768px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
